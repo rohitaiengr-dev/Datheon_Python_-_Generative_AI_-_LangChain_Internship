@@ -1,0 +1,9 @@
+quarter,region,revenue_usd,expenses_usd,active_customers
+Q1-2025,North America,485000,310000,1240
+Q1-2025,Europe,312000,215000,830
+Q2-2025,North America,540000,325000,1410
+Q2-2025,Europe,358000,228000,960
+Q3-2025,North America,610000,348000,1625
+Q3-2025,Europe,405000,245000,1115
+Q4-2025,North America,695000,372000,1890
+Q4-2025,Europe,468000,268000,1305
