@@ -13,7 +13,7 @@ A console-based autonomous AI agent built with **LangChain** that binds multiple
 ## Project Structure
 
 ```text
-Task 1/
+Task-3-Multi-Tool-Autonomous-AI-Agent/
 ├── main.py                  # Interactive & single-query console CLI
 ├── requirements.txt         # Python dependencies
 ├── .env.example             # Sample environment configuration

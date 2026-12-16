@@ -13,7 +13,7 @@ A Retrieval-Augmented Generation (RAG) document Q&A pipeline built with **LangCh
 ## Project Structure
 
 ```text
-Task 2/
+Task-2-Document-QA-RAG-Vector-Embeddings/
 ├── main.py                        # CLI for indexing PDFs/TXT/MD & interactive/single Q&A
 ├── requirements.txt               # Python dependencies
 ├── .env.example                   # Sample environment configuration

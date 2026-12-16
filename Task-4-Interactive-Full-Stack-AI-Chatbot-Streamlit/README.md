@@ -15,7 +15,7 @@ A responsive conversational AI web application built with **Streamlit** and **La
 ## Project Structure
 
 ```text
-Task 3/
+Task-4-Interactive-Full-Stack-AI-Chatbot-Streamlit/
 ├── app.py                   # Streamlit chat web UI (st.chat_message, st.chat_input, st.session_state)
 ├── .streamlit/config.toml   # Custom light theme configuration
 ├── requirements.txt         # Python dependencies
