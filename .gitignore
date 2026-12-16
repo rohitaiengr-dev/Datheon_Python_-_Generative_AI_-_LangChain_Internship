@@ -5,5 +5,7 @@ __pycache__/
 *$py.class
 .env
 .pytest_cache/
+chroma_db/
+faiss_index/
 *.log
 .DS_Store
